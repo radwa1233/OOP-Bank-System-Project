@@ -12,7 +12,7 @@ class clsRegisterLoginScreen : protected clsScreen
     static vector<string> _LoadRegisterDataFromFile()
     {
         vector<string> vLoginData;
-        fstream MyFile("LoginRegister.txt", ios::in);
+        fstream MyFile("data/LoginRegister.txt", ios::in);
 
         if (MyFile.is_open())
         {

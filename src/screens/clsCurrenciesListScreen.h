@@ -17,7 +17,7 @@ class clsCurrenciesListScreen:protected clsScreen
 
       
             vector<string> vCurrenciesData;
-            fstream MyFile("Currencies.txt", ios::in);
+            fstream MyFile("data/Currencies.txt", ios::in);
 
             if (MyFile.is_open())
             {

@@ -30,7 +30,7 @@ class TransferLogScreen:protected clsScreen
     static vector<string> _LoadRegisterDataFromFile()
     {
         vector<string> vLoginData;
-        fstream MyFile("TransferLog.txt", ios::in);
+        fstream MyFile("data/TransferLog.txt", ios::in);
 
         if (MyFile.is_open())
         {
