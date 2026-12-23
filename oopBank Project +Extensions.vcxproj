@@ -70,6 +70,11 @@
     <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
   </ImportGroup>
   <PropertyGroup Label="UserMacros" />
+  <ItemDefinitionGroup>
+    <ClCompile>
+      <AdditionalIncludeDirectories>$(ProjectDir)src\core;$(ProjectDir)src\lib;$(ProjectDir)src\screens;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+  </ItemDefinitionGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
     <ClCompile>
       <WarningLevel>Level3</WarningLevel>
@@ -127,51 +132,51 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <ClCompile Include="clsDeleteUserScreen.cpp" />
-    <ClCompile Include="oopBank Project +Extensions.cpp" />
-    <ClCompile Include="roro.cpp" />
+    <ClCompile Include="src\screens\clsDeleteUserScreen.cpp" />
+    <ClCompile Include="src\oopBank Project +Extensions.cpp" />
+    <ClCompile Include="src\core\roro.cpp" />
   </ItemGroup>
   <ItemGroup>
-    <ClInclude Include="clsAddNewClientScreen.h" />
-    <ClInclude Include="clsAddNewUserScreen.h" />
-    <ClInclude Include="clsBankClient.h" />
-    <ClInclude Include="clsCalculatorScreen.h" />
-    <ClInclude Include="clsClientListScreen.h" />
-    <ClInclude Include="clsCurrenciesListScreen.h" />
-    <ClInclude Include="clsCurrency.h" />
-    <ClInclude Include="clsCurrencyExchangeScreen.h" />
-    <ClInclude Include="clsCurrencyMainScreen.h" />
-    <ClInclude Include="clsDate.h" />
-    <ClInclude Include="clsDeleteClientScreen.h" />
-    <ClInclude Include="clsDeleteUserScreen.h" />
-    <ClInclude Include="clsDepositScreen.h" />
-    <ClInclude Include="clsFindClientScreen.h" />
-    <ClInclude Include="clsFindCurrencyScreen.h" />
-    <ClInclude Include="clsFindUserScreen.h" />
-    <ClInclude Include="clsInputValidate.h" />
-    <ClInclude Include="clsLoginScreen.h" />
-    <ClInclude Include="clsMainScreen.h" />
-    <ClInclude Include="clsManageUsersScreen.h" />
-    <ClInclude Include="clsPerson.h" />
-    <ClInclude Include="clsRegesterLoginScreen.h" />
-    <ClInclude Include="clsScreen.h" />
-    <ClInclude Include="clsString.h" />
-    <ClInclude Include="clsTotalBalancesScreen.h" />
-    <ClInclude Include="clsTransactionsScreen.h" />
-    <ClInclude Include="clsTransfreScreen.h" />
-    <ClInclude Include="clsUpateCurrencyScreen.h" />
-    <ClInclude Include="clsUpdateClientScreen.h" />
-    <ClInclude Include="clsUpdateUserScreen.h" />
-    <ClInclude Include="clsUser.h" />
-    <ClInclude Include="clsUsersListScreen.h" />
-    <ClInclude Include="clsUtil.h" />
-    <ClInclude Include="clsWithdrwaScreen.h" />
-    <ClInclude Include="Radwa.h" />
-    <ClInclude Include="resource.h" />
-    <ClInclude Include="TransferLogScreen.h" />
+    <ClInclude Include="src\screens\clsAddNewClientScreen.h" />
+    <ClInclude Include="src\screens\clsAddNewUserScreen.h" />
+    <ClInclude Include="src\core\clsBankClient.h" />
+    <ClInclude Include="src\screens\clsCalculatorScreen.h" />
+    <ClInclude Include="src\screens\clsClientListScreen.h" />
+    <ClInclude Include="src\screens\clsCurrenciesListScreen.h" />
+    <ClInclude Include="src\core\clsCurrency.h" />
+    <ClInclude Include="src\screens\clsCurrencyExchangeScreen.h" />
+    <ClInclude Include="src\screens\clsCurrencyMainScreen.h" />
+    <ClInclude Include="src\lib\clsDate.h" />
+    <ClInclude Include="src\screens\clsDeleteClientScreen.h" />
+    <ClInclude Include="src\screens\clsDeleteUserScreen.h" />
+    <ClInclude Include="src\screens\clsDepositScreen.h" />
+    <ClInclude Include="src\screens\clsFindClientScreen.h" />
+    <ClInclude Include="src\screens\clsFindCurrencyScreen.h" />
+    <ClInclude Include="src\screens\clsFindUserScreen.h" />
+    <ClInclude Include="src\lib\clsInputValidate.h" />
+    <ClInclude Include="src\screens\clsLoginScreen.h" />
+    <ClInclude Include="src\screens\clsMainScreen.h" />
+    <ClInclude Include="src\screens\clsManageUsersScreen.h" />
+    <ClInclude Include="src\core\clsPerson.h" />
+    <ClInclude Include="src\screens\clsRegesterLoginScreen.h" />
+    <ClInclude Include="src\screens\clsScreen.h" />
+    <ClInclude Include="src\lib\clsString.h" />
+    <ClInclude Include="src\screens\clsTotalBalancesScreen.h" />
+    <ClInclude Include="src\screens\clsTransactionsScreen.h" />
+    <ClInclude Include="src\screens\clsTransfreScreen.h" />
+    <ClInclude Include="src\screens\clsUpateCurrencyScreen.h" />
+    <ClInclude Include="src\screens\clsUpdateClientScreen.h" />
+    <ClInclude Include="src\screens\clsUpdateUserScreen.h" />
+    <ClInclude Include="src\core\clsUser.h" />
+    <ClInclude Include="src\screens\clsUsersListScreen.h" />
+    <ClInclude Include="src\lib\clsUtil.h" />
+    <ClInclude Include="src\screens\clsWithdrwaScreen.h" />
+    <ClInclude Include="src\core\Radwa.h" />
+    <ClInclude Include="src\resource.h" />
+    <ClInclude Include="src\screens\TransferLogScreen.h" />
   </ItemGroup>
   <ItemGroup>
-    <ResourceCompile Include="oopBank Project +Extensions.rc" />
+    <ResourceCompile Include="src\oopBank Project +Extensions.rc" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">

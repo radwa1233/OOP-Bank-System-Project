@@ -71,7 +71,7 @@ private:
         vector <clsUser> vUsers;
 
         fstream MyFile;
-        MyFile.open("Users.txt", ios::in);//read Mode
+        MyFile.open("data/Users.txt", ios::in);//read Mode
 
         if (MyFile.is_open())
         {
@@ -99,7 +99,7 @@ private:
     {
 
         fstream MyFile;
-        MyFile.open("Users.txt", ios::out);//overwrite
+        MyFile.open("data/Users.txt", ios::out);//overwrite
 
         string DataLine;
 
@@ -152,7 +152,7 @@ private:
     void _AddDataLineToFile(string  stDataLine)
     {
         fstream MyFile;
-        MyFile.open("Users.txt", ios::out | ios::app);
+        MyFile.open("data/Users.txt", ios::out | ios::app);
 
         if (MyFile.is_open())
         {
@@ -235,7 +235,7 @@ public:
     static clsUser Find(string UserName)
     {
         fstream MyFile;
-        MyFile.open("Users.txt", ios::in);//read Mode
+        MyFile.open("data/Users.txt", ios::in);//read Mode
 
         if (MyFile.is_open())
         {
@@ -261,7 +261,7 @@ public:
     {
 
         fstream MyFile;
-        MyFile.open("Users.txt", ios::in);//read Mode
+        MyFile.open("data/Users.txt", ios::in);//read Mode
 
         if (MyFile.is_open())
         {
@@ -384,7 +384,7 @@ public:
         string stDataLine = _PrepareLogInRecord();
 
         fstream MyFile;
-        MyFile.open("LoginRegister.txt", ios::out | ios::app);
+        MyFile.open("data/LoginRegister.txt", ios::out | ios::app);
 
         if (MyFile.is_open())
         {
@@ -402,7 +402,7 @@ public:
         string stDataLine = _PrepareLogInRecord();
 
         fstream MyFile;
-        MyFile.open("LoginTransfer.txt", ios::out | ios::app);
+        MyFile.open("data/LoginTransfer.txt", ios::out | ios::app);
 
         if (MyFile.is_open())
         {
