@@ -51,7 +51,7 @@ private:
         vector <clsBankClient> vClients;
 
         fstream MyFile;
-        MyFile.open("Clients.txt", ios::in);
+        MyFile.open("data/Clients.txt", ios::in);
 
         if (MyFile.is_open())
         {
@@ -79,7 +79,7 @@ private:
     {
 
         fstream MyFile;
-        MyFile.open("Clients.txt", ios::out);
+        MyFile.open("data/Clients.txt", ios::out);
 
         string DataLine;
 
@@ -131,7 +131,7 @@ private:
     void _AddDataLineToFile(string  stDataLine)
     {
         fstream MyFile;
-        MyFile.open("Clients.txt", ios::out | ios::app);
+        MyFile.open("data/Clients.txt", ios::out | ios::app);
 
         if (MyFile.is_open())
         {
@@ -207,7 +207,7 @@ public:
 
 
         fstream MyFile;
-        MyFile.open("Clients.txt", ios::in);
+        MyFile.open("data/Clients.txt", ios::in);
 
         if (MyFile.is_open())
         {
@@ -236,7 +236,7 @@ public:
 
 
         fstream MyFile;
-        MyFile.open("Clients.txt", ios::in);
+        MyFile.open("data/Clients.txt", ios::in);
 
         if (MyFile.is_open())
         {
@@ -401,7 +401,7 @@ public:
             + " | Balance2: " + to_string(DestinationClient.AccountBalance)
             + " | User: " + UserName;
 
-        fstream MyFile("TransferLog.txt", ios::out | ios::app);
+        fstream MyFile("data/TransferLog.txt", ios::out | ios::app);
         if (MyFile.is_open())
         {
             MyFile << Line << endl;

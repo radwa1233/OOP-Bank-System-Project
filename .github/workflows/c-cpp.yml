@@ -8,16 +8,15 @@ on:
 
 jobs:
   build:
-    runs-on: ubuntu-latest
+    # The code uses a Visual Studio feature (__declspec(property)), so it is built with Visual Studio.
+    runs-on: windows-2022
 
     steps:
     - uses: actions/checkout@v4
-    
-    - name: install g++ compiler
-      run: sudo apt-get update && sudo apt-get install -y g++
 
     - name: Build the C++ project
-      run: g++ oopBank\ Project\ +Extensions.cpp clsDeleteUserScreen.cpp clsCurrency.cpp roro.cpp -o BankSystem.exe
-
-    - name: Run the Bank System
-      run: ./BankSystem.exe
+      shell: pwsh
+      run: |
+        $msbuild = & "${env:ProgramFiles(x86)}\Microsoft Visual Studio\Installer\vswhere.exe" -latest -requires Microsoft.Component.MSBuild -find "MSBuild\**\Bin\MSBuild.exe" | Select-Object -First 1
+        & $msbuild "oopBank Project +Extensions.vcxproj" -nologo -v:minimal -t:Rebuild -p:Configuration=Debug -p:Platform=x64
+        exit $LASTEXITCODE

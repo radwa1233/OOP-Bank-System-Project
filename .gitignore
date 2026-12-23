@@ -1,0 +1,13 @@
+# Visual Studio output and personal settings
+.vs/
+x64/
+Debug/
+Release/
+*.aps
+*.user
+
+# g++ output
+*.exe
+
+# The program writes this file itself (system("pause>0"))
+/0

@@ -15,131 +15,131 @@
     </Filter>
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="oopBank Project +Extensions.cpp">
+    <ClCompile Include="src\oopBank Project +Extensions.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="clsDeleteUserScreen.cpp">
+    <ClCompile Include="src\screens\clsDeleteUserScreen.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="roro.cpp">
+    <ClCompile Include="src\core\roro.cpp">
       <Filter>Header Files</Filter>
     </ClCompile>
   </ItemGroup>
   <ItemGroup>
-    <ClInclude Include="clsUser.h">
+    <ClInclude Include="src\core\clsUser.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="clsScreen.h">
+    <ClInclude Include="src\screens\clsScreen.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="clsAddNewClientScreen.h">
+    <ClInclude Include="src\screens\clsAddNewClientScreen.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="clsUpdateClientScreen.h">
+    <ClInclude Include="src\screens\clsUpdateClientScreen.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="clsFindClientScreen.h">
+    <ClInclude Include="src\screens\clsFindClientScreen.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="clsManageUsersScreen.h">
+    <ClInclude Include="src\screens\clsManageUsersScreen.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="clsTransactionsScreen.h">
+    <ClInclude Include="src\screens\clsTransactionsScreen.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="clsDeleteClientScreen.h">
+    <ClInclude Include="src\screens\clsDeleteClientScreen.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="clsMainScreen.h">
+    <ClInclude Include="src\screens\clsMainScreen.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="resource.h">
+    <ClInclude Include="src\resource.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="clsLoginScreen.h">
+    <ClInclude Include="src\screens\clsLoginScreen.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="clsFindUserScreen.h">
+    <ClInclude Include="src\screens\clsFindUserScreen.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="clsUpdateUserScreen.h">
+    <ClInclude Include="src\screens\clsUpdateUserScreen.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="clsDeleteUserScreen.h">
+    <ClInclude Include="src\screens\clsDeleteUserScreen.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="clsAddNewUserScreen.h">
+    <ClInclude Include="src\screens\clsAddNewUserScreen.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="clsUsersListScreen.h">
+    <ClInclude Include="src\screens\clsUsersListScreen.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="clsBankClient.h">
+    <ClInclude Include="src\core\clsBankClient.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="clsTotalBalancesScreen.h">
+    <ClInclude Include="src\screens\clsTotalBalancesScreen.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="clsWithdrwaScreen.h">
+    <ClInclude Include="src\screens\clsWithdrwaScreen.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="clsDepositScreen.h">
+    <ClInclude Include="src\screens\clsDepositScreen.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="clsInputValidate.h">
+    <ClInclude Include="src\lib\clsInputValidate.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="clsDate.h">
+    <ClInclude Include="src\lib\clsDate.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="clsString.h">
+    <ClInclude Include="src\lib\clsString.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="clsUtil.h">
+    <ClInclude Include="src\lib\clsUtil.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="clsClientListScreen.h">
+    <ClInclude Include="src\screens\clsClientListScreen.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="clsPerson.h">
+    <ClInclude Include="src\core\clsPerson.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="Radwa.h">
+    <ClInclude Include="src\core\Radwa.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="clsRegesterLoginScreen.h">
+    <ClInclude Include="src\screens\clsRegesterLoginScreen.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="clsTransfreScreen.h">
+    <ClInclude Include="src\screens\clsTransfreScreen.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="TransferLogScreen.h">
+    <ClInclude Include="src\screens\TransferLogScreen.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="clsCurrency.h">
+    <ClInclude Include="src\core\clsCurrency.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="clsCurrencyMainScreen.h">
+    <ClInclude Include="src\screens\clsCurrencyMainScreen.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="clsCurrenciesListScreen.h">
+    <ClInclude Include="src\screens\clsCurrenciesListScreen.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="clsFindCurrencyScreen.h">
+    <ClInclude Include="src\screens\clsFindCurrencyScreen.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="clsUpateCurrencyScreen.h">
+    <ClInclude Include="src\screens\clsUpateCurrencyScreen.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="clsCalculatorScreen.h">
+    <ClInclude Include="src\screens\clsCalculatorScreen.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="clsCurrencyExchangeScreen.h">
+    <ClInclude Include="src\screens\clsCurrencyExchangeScreen.h">
       <Filter>Header Files</Filter>
     </ClInclude>
   </ItemGroup>
   <ItemGroup>
-    <ResourceCompile Include="oopBank Project +Extensions.rc">
+    <ResourceCompile Include="src\oopBank Project +Extensions.rc">
       <Filter>Resource Files</Filter>
     </ResourceCompile>
   </ItemGroup>
