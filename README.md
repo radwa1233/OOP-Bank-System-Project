@@ -21,3 +21,5 @@ The code uses a Visual Studio feature (`__declspec(property)`), so g++ does not 
 ## Data files
 
 One record on each line, with `#//#` between the fields. `Users.txt` holds the people who can sign in, `Clients.txt` the bank clients, `Currencies.txt` the exchange rates. The program adds to `LoginRegister.txt` and `TransferLog.txt` as it runs.
+
+The people and numbers in these files are made up. To sign in, use one of the users in `Users.txt`.
